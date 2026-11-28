@@ -66,3 +66,5 @@ node /bot/main.ts
 
 `MAKEFUN_INPUT_DIR` / `MAKEFUN_OUTPUT_DIR` override `/input` and `/output`
 (the kit's local grading uses them).
+
+Built for the make.fun bounty — play along: https://make.fun/r/7n8phv37
